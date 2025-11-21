@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Kereta Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- INTRO ANIMASI KERETA -->
+    <div id="intro">
+        <div class="asap"></div>
+        <img src="https://i.ibb.co/5GTwKyH/train.png" class="kereta">
+        <div class="lampu"></div>
+        <img src="https://i.ibb.co/1KRQ8Px/masinis.png" class="masinis">
+
+        <audio id="horn">
+            <source src="https://www.myinstants.com/media/sounds/train-horn-mp3cut.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <header>
+        <h1>Jadwal Kereta Api Indonesia</h1>
+        <p>Pilih daerah tujuan untuk melihat jadwal & harga tiket</p>
+    </header>
+
+    <div class="container">
+        <label for="daerah">Pilih Daerah Tujuan :</label>
+        <select id="daerah"></select>
+
+        <button id="tampilkan">Tampilkan Jadwal</button>
+
+        <div class="hasil-box" id="hasil">Hasil jadwal kereta akan muncul disini...</div>
+    </div>
+
+    <footer>
+        &copy; 2025 Jadwal Kereta Indonesia | Dibuat untuk pemula belajar coding ♥
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
