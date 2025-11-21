@@ -1,0 +1,190 @@
+/* ====================== */
+/* BACKGROUND ANIMASI     */
+/* ====================== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #d8e8ff, #ffffff);
+    background-size: 100% 200%;
+    animation: bgMove 8s ease-in-out infinite;
+}
+
+/* Background bergerak lembut */
+@keyframes bgMove {
+    0% { background-position: 0% 0%; }
+    50% { background-position: 0% 20%; }
+    100% { background-position: 0% 0%; }
+}
+
+/* ====================== */
+/* INTRO ANIMASI KERETA   */
+/* ====================== */
+#intro {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #0a3d62;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+
+    animation: introFadeOut 1.3s ease-in-out forwards;
+    animation-delay: 3.5s;
+}
+
+/* Kereta */
+.kereta {
+    width: 380px;
+    position: absolute;
+    bottom: 20px;
+    animation: trainMove 2.3s ease-out forwards, vibrate 0.15s infinite linear 2.3s;
+}
+
+/* Kereta bergerak */
+@keyframes trainMove {
+    0% { transform: translateX(-500px); }
+    70% { transform: translateX(0); }
+    100% { transform: translateX(0); }
+}
+
+/* Getaran kereta */
+@keyframes vibrate {
+    0% { transform: translateX(-1px); }
+    50% { transform: translateX(1px); }
+    100% { transform: translateX(-1px); }
+}
+
+/* Masinis */
+.masinis {
+    width: 120px;
+    position: absolute;
+    bottom: 95px;
+    left: calc(50% - 20px);
+    opacity: 0;
+    animation: showMasinis 1.4s ease-out forwards;
+    animation-delay: 1.5s;
+}
+
+/* Muncul lucu */
+@keyframes showMasinis {
+    0% { transform: translateY(40px) rotate(-6deg); opacity: 0; }
+    100% { transform: translateY(0) rotate(0deg); opacity: 1; }
+}
+
+/* Asap */
+.asap {
+    width: 40px;
+    height: 40px;
+    background: #ffffff88;
+    border-radius: 50%;
+    position: absolute;
+    top: 160px;
+    left: calc(50% - 140px);
+    opacity: 0;
+    animation: asapKeluar 3s ease-out infinite;
+}
+
+@keyframes asapKeluar {
+    0% { transform: translateY(20px) scale(0.2); opacity: 0; }
+    30% { opacity: 1; }
+    100% { transform: translateY(-80px) scale(1.3); opacity: 0; }
+}
+
+/* Lampu */
+.lampu {
+    width: 40px;
+    height: 40px;
+    background: yellow;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 63px;
+    left: calc(50% + 120px);
+    opacity: 0;
+    filter: blur(4px);
+
+    animation: blinkLampu 0.6s infinite 2.4s;
+}
+
+@keyframes blinkLampu {
+    0% { opacity: 0; }
+    50% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+/* Fade intro */
+@keyframes introFadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; visibility: hidden; }
+}
+
+/* ====================== */
+/* HEADER, BOX, BUTTON    */
+/* ====================== */
+
+header {
+    background: #0a3d62;
+    padding: 30px;
+    text-align: center;
+    color: white;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+
+.container {
+    background: white;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #aaa;
+    animation: scaleUp 0.8s ease-out;
+}
+
+@keyframes scaleUp {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+button {
+    background: #1e90ff;
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Tombol goyang lucu */
+button:hover {
+    background: #0c63bd;
+    transform: scale(1.05) rotate(1deg);
+}
+
+/* Box hasil */
+.hasil-box {
+    margin-top: 20px;
+    background: #f1f7ff;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #bdd4ff;
+    min-height: 100px;
+    font-size: 17px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 15px;
+    background: #0a3d62;
+    color: white;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+}
